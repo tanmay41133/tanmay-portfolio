@@ -1,4 +1,4 @@
-﻿@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+﻿@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=DM+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
   font-family: "Space Grotesk", sans-serif;
@@ -616,8 +616,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 /* NEURAL TYPOGRAPHY START */
 
 /* Futuristic condensed typography */
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800;1,900&family=DM+Sans:wght@400;500;600;700;800&display=swap');
-
 :root {
   --neural-orange: #ff7200;
 }
@@ -3681,4 +3679,181 @@ nav a:hover,
 }
 
 /* MOBILE HERO AND NAVBAR REPAIR END */
+
+
+
+/* FINAL MOBILE LAYOUT REPAIR START */
+
+@media screen and (max-width: 650px) {
+
+  /* Navbar scrolls away instead of staying fixed */
+  .navbar {
+    position: relative !important;
+    top: auto !important;
+    z-index: 20;
+    width: 100%;
+    min-height: auto !important;
+    padding: 15px 5% !important;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 8px !important;
+  }
+
+  /* Stack illustration first, introduction second */
+  .hero {
+    display: flex !important;
+    flex-direction: column-reverse !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+    width: 100%;
+    min-height: auto !important;
+    padding: 38px 6% 65px !important;
+    overflow: hidden;
+    text-align: center;
+  }
+
+  /* Illustration and its labels now occupy real layout space */
+  .hero-art {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-width: 100% !important;
+    flex: 0 0 auto !important;
+    gap: 0 !important;
+    margin: 0 !important;
+    padding: 0 0 10px !important;
+    transform: none !important;
+    overflow: visible !important;
+  }
+
+  .art-top-label {
+    position: static !important;
+    width: 100%;
+    margin: 0 0 20px !important;
+    text-align: center;
+    line-height: 1.5;
+  }
+
+  /* Square atomic illustration with no negative spacing */
+  .hero-art .atomic-system {
+    position: relative !important;
+    display: block !important;
+    width: min(300px, 82vw) !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+    max-width: 300px !important;
+    flex: 0 0 auto !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    transform: none !important;
+  }
+
+  .atomic-search-trigger {
+    overflow: visible !important;
+  }
+
+  .atomic-search-hint {
+    display: none !important;
+  }
+
+  .art-bottom-label {
+    position: static !important;
+    display: flex !important;
+    width: 100%;
+    max-width: 340px;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 22px auto 0 !important;
+    font-size: 9px;
+    line-height: 1.6;
+  }
+
+  .art-coordinate {
+    position: static !important;
+    display: block;
+    margin: 14px auto 0 !important;
+    text-align: center;
+    line-height: 1.5;
+  }
+
+  .hero-search-shortcut {
+    position: relative !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    max-width: 100%;
+    margin: 24px auto 0 !important;
+    padding: 11px 13px !important;
+    white-space: nowrap;
+    font-size: 9px;
+    z-index: 2;
+  }
+
+  /* Introduction begins only after the entire artwork */
+  .hero-content {
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 28px 0 0 !important;
+    text-align: center;
+    z-index: 2;
+  }
+
+  .hero-content .eyebrow {
+    margin-bottom: 24px;
+    line-height: 1.7;
+    font-size: 10px;
+    letter-spacing: 1.3px;
+  }
+
+  .hero-kicker {
+    margin-bottom: 14px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(64px, 17vw, 88px) !important;
+    line-height: 0.95 !important;
+    margin-bottom: 26px;
+  }
+
+  .hero-role {
+    justify-content: center;
+    flex-wrap: wrap;
+    line-height: 1.6;
+  }
+
+  .hero-description {
+    margin: 0 auto 25px !important;
+    max-width: 490px;
+    line-height: 1.8 !important;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero-meta {
+    justify-content: center;
+    margin-top: 28px;
+    line-height: 1.7;
+  }
+
+  .hero-bottom {
+    display: none !important;
+  }
+}
+
+/* FINAL MOBILE LAYOUT REPAIR END */
+
 
