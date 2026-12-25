@@ -3507,3 +3507,178 @@ nav a:hover,
   top: 85%;
 }
 /* ELECTRONS FOLLOW THEIR ORBITS END */
+
+
+/* MOBILE HERO AND NAVBAR REPAIR START */
+
+@media (max-width: 650px) {
+
+    /* Navbar should scroll away naturally */
+    .navbar {
+        position: relative !important;
+        top: auto !important;
+        min-height: auto;
+        padding: 15px 5%;
+        gap: 15px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .nav-links a {
+        padding: 9px 13px !important;
+        font-size: 10px;
+    }
+
+    /* Give the complete hero a clean vertical layout */
+    .hero {
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 30px;
+        min-height: auto;
+        padding: 42px 6% 75px;
+        overflow: hidden;
+        text-align: center;
+    }
+
+    /* Remove scaling and negative margins */
+    .hero-art {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        flex-shrink: 1;
+        transform: none !important;
+        margin: 0 !important;
+        padding: 0 0 8px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 0;
+    }
+
+    /* Top label */
+    .art-top-label {
+        position: static;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    /* Atomic illustration */
+    .hero-art .atomic-system {
+        width: min(300px, 82vw);
+        height: auto;
+        aspect-ratio: 1 / 1;
+        max-width: 300px;
+        flex-shrink: 0;
+        margin: 0 auto !important;
+    }
+
+    /* Keep the emblem and orbit inside the illustration */
+    .atomic-search-trigger {
+        overflow: visible;
+    }
+
+    /* Hide hover-only hint on touch screens */
+    .atomic-search-hint {
+        display: none !important;
+    }
+
+    /* Labels below illustration */
+    .art-bottom-label {
+        position: static;
+        width: 100%;
+        max-width: 340px;
+        margin: 20px auto 0 !important;
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: 9px;
+        line-height: 1.5;
+    }
+
+    .art-coordinate {
+        position: static;
+        margin: 15px auto 0 !important;
+        text-align: center;
+        font-size: 9px;
+    }
+
+    /* Search button gets its own space */
+    .hero-search-shortcut {
+        position: relative !important;
+        display: flex;
+        width: fit-content;
+        max-width: 100%;
+        margin: 24px auto 0 !important;
+        padding: 11px 13px;
+        font-size: 9px;
+        white-space: nowrap;
+        z-index: 2;
+    }
+
+    /* Introduction starts after the complete illustration */
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+        position: relative;
+        z-index: 2;
+        margin: 0;
+        text-align: center;
+    }
+
+    .eyebrow {
+        margin-bottom: 25px;
+        line-height: 1.7;
+        font-size: 10px;
+        letter-spacing: 1.4px;
+    }
+
+    .hero-kicker {
+        margin-bottom: 15px;
+    }
+
+    .hero h1 {
+        font-size: clamp(65px, 17vw, 88px);
+        line-height: 0.95;
+        margin-bottom: 28px;
+    }
+
+    .hero-role {
+        justify-content: center;
+        flex-wrap: wrap;
+        line-height: 1.6;
+    }
+
+    .hero-description {
+        margin: 0 auto 25px;
+        max-width: 490px;
+        line-height: 1.8;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero-meta {
+        justify-content: center;
+        margin-top: 30px;
+        line-height: 1.7;
+    }
+
+    .hero-bottom {
+        display: none;
+    }
+}
+
+/* MOBILE HERO AND NAVBAR REPAIR END */
+
